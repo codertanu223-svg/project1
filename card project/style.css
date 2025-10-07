@@ -1,0 +1,114 @@
+/* Import a cl  box-sizing: border-box;
+ean font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, rgb(221, 139, 152), #7317be, #35065c, #7e509c);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card styling */
+.card {
+  width: 330px;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  transition: 0.4s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Header with gradient */
+.card-header {
+  width: 100%;
+  height: 150px;
+  background: linear-gradient(135deg, #667eea, #764ba2, #6b8dd6);
+  position: relative;
+}
+
+/* Profile image */
+.profile-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 5px solid white;
+  position: absolute;
+  bottom: 0011px;
+  left: 50%;
+  transform: translateX(-50%);
+  object-fit: cover;
+}
+
+/* Card content */
+.card-body {
+  text-align: center;
+  padding: 70px 20px 30px;
+  background-color:black;
+}
+
+.name {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #f3f2f2;
+}
+
+.role {
+  color: #777;
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+}
+
+.about {
+  font-size: 0.9rem;
+  color: #ebe3e3;
+  margin-bottom: 20px;
+
+  
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn {
+  border: none;
+  padding: 10px 18px;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Button colors */
+.follow {
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+  color: white;
+}
+
+.message {
+  background: linear-gradient(135deg, #fa709a, #fee140);
+  color: white;
+}
+
+/* Hover effects */
+.btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
